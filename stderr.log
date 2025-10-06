@@ -1,0 +1,38 @@
+ReferenceError: /home/imtiyazalamwork/public_html/nodeapp/views/index.ejs:13
+    11| 
+    12|   <!-- Show alert if message exists -->
+ >> 13|   <% if (req.query.msg) { %>
+    14|     <div class="alert alert-info alert-dismissible fade show" role="alert">
+    15|       <%= req.query.msg %>
+    16|       <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+
+req is not defined
+    at eval ("/home/imtiyazalamwork/public_html/nodeapp/views/index.ejs":12:8)
+    at index (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/express/lib/application.js:609:3)
+    at ServerResponse.render (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/express/lib/response.js:1049:7)
+    at Statement.<anonymous> (/home/imtiyazalamwork/public_html/nodeapp/server.js:42:9)
+    at Statement.replacement (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/sqlite3/lib/trace.js:25:27)
+ReferenceError: /home/imtiyazalamwork/public_html/nodeapp/views/index.ejs:13
+    11| 
+    12|   <!-- Show alert if message exists -->
+ >> 13|   <% if (req.query.msg) { %>
+    14|     <div class="alert alert-info alert-dismissible fade show" role="alert">
+    15|       <%= req.query.msg.replace(/\+/g, ' ') %>
+    16|       <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+
+req is not defined
+    at eval ("/home/imtiyazalamwork/public_html/nodeapp/views/index.ejs":12:8)
+    at index (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/express/lib/application.js:609:3)
+    at ServerResponse.render (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/express/lib/response.js:1049:7)
+    at Statement.<anonymous> (/home/imtiyazalamwork/public_html/nodeapp/server.js:42:9)
+    at Statement.replacement (/home/imtiyazalamwork/nodevenv/public_html/nodeapp/22/lib/node_modules/sqlite3/lib/trace.js:25:27)
